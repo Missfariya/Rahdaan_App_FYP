@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609029368058",
+    "project_id": "raahdanapp",
+    "storage_bucket": "raahdanapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609029368058:android:728f332e75558862a64143",
+        "android_client_info": {
+          "package_name": "com.example.karsaaz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmJHR1pV1iEWHr7beIZ-BKyR1c8Qo6vNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
